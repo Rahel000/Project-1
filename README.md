@@ -13,7 +13,7 @@ Simulasi robot beroda (differential drive) berkamera depan yang berjalan otomati
 
 ## Demo
 
-🎥 **Video simulasi (screen record Gazebo dan RViz):** ISI_LINK_VIDEO
+🎥 **Video simulasi (screen record Gazebo dan RViz):** https://drive.google.com/file/d/1Iut_WbrL4vDnKm4Cf8pMCo7DPY9Gcfsn/view?usp=drive_link
 
 **1. Lapangan di Gazebo saat robot di posisi start**
 
