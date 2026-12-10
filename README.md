@@ -13,7 +13,7 @@ Simulasi robot beroda (differential drive) berkamera depan yang berjalan otomati
 
 ## Demo
 
-🎥 **Video simulasi (screen record Gazebo dan RViz):** https://drive.google.com/file/d/1Iut_WbrL4vDnKm4Cf8pMCo7DPY9Gcfsn/view?usp=drive_link
+🎥 **Video simulasi (screen record Gazebo dan RViz):** [Tonton di Google Drive](https://drive.google.com/file/d/1Iut_WbrL4vDnKm4Cf8pMCo7DPY9Gcfsn/view?usp=drive_link)
 
 **1. Lapangan di Gazebo saat robot di posisi start**
 
@@ -25,23 +25,17 @@ Simulasi robot beroda (differential drive) berkamera depan yang berjalan otomati
 
 **3. Robot mendeteksi bola sebagai objek**
 
-![Deteksi bola](docs/images/ss_deteksi_bola.png)
+| Tampak 1 | Tampak 2 |
+|---|---|
+| ![Deteksi bola 1](docs/images/ss_deteksi_bola1.jpeg) | ![Deteksi bola 2](docs/images/ss_deteksi_bola2.jpeg) |
 
 **4. Robot mendeteksi balok biru dan melakukan capture**
 
-![Capture balok biru](docs/images/ss_capture_biru.png)
+![Capture balok biru](docs/images/ss_capture_biru.jpeg)
 
 **5. Robot mendeteksi balok hijau dan melakukan capture**
 
-![Capture balok hijau](docs/images/ss_capture_hijau.png)
-
-## Deskripsi Tugas
-
-1. Membuat simulasi arsitektur robot menggunakan Gazebo dan ROS.
-2. Robot melintas dari titik start sampai docking ke finish dengan melewati obstacle.
-3. Memvisualisasikan setiap pergerakan robot dengan RViz.
-4. Mendemokan hasil project.
-5. Mendokumentasikan hasil project dan membuat laporan.
+![Capture balok hijau](docs/images/ss_capture_hijau.jpeg)
 
 ## Lapangan
 
