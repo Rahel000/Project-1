@@ -1,0 +1,70 @@
+<?xml version="1.0" ?>
+<sdf version="1.8">
+  <world name="lintasan_a_world">
+
+    <physics name="1ms" type="ignored">
+      <max_step_size>0.001</max_step_size>
+      <real_time_factor>1.0</real_time_factor>
+    </physics>
+
+    <plugin filename="gz-sim-physics-system" name="gz::sim::systems::Physics"/>
+    <plugin filename="gz-sim-user-commands-system" name="gz::sim::systems::UserCommands"/>
+    <plugin filename="gz-sim-scene-broadcaster-system" name="gz::sim::systems::SceneBroadcaster"/>
+    <plugin filename="gz-sim-sensors-system" name="gz::sim::systems::Sensors">
+      <render_engine>ogre2</render_engine>
+    </plugin>
+
+    <light type="directional" name="sun">
+      <cast_shadows>true</cast_shadows>
+      <pose>0 0 10 0 0 0</pose>
+      <diffuse>0.8 0.8 0.8 1</diffuse>
+      <specular>0.2 0.2 0.2 1</specular>
+      <direction>-0.5 0.1 -0.9</direction>
+    </light>
+
+    <model name="ground_plane">
+      <static>true</static>
+      <link name="link">
+        <collision name="collision">
+          <geometry><plane><normal>0 0 1</normal><size>30 30</size></plane></geometry>
+        </collision>
+        <visual name="visual">
+          <geometry><plane><normal>0 0 1</normal><size>30 30</size></plane></geometry>
+          <material><ambient>0.8 0.8 0.8 1</ambient><diffuse>0.8 0.8 0.8 1</diffuse></material>
+        </visual>
+      </link>
+    </model>
+
+    <!-- Garis jalur + bingkai map (hanya visual) -->
+
+    <!-- Kotak start / finish -->
+    <model name="start_finish_box"><static>true</static><pose>10.7000 -12.9000 0.0500 0 0 0</pose><link name="link"><visual name="visual"><geometry><box><size>0.5 1.0 1.1</size></box></geometry><material><ambient>1 0 0 1</ambient><diffuse>1 0 0 1</diffuse></material></visual><collision name="col"><geometry><box><size>0.5 1.0 1.1</size></box></geometry></collision></link></model>
+
+    <!-- Balok target -->
+    <model name="block_blue"><static>true</static><pose>-9.7900 -8.7200 0.1000 0 0 0</pose><link name="link"><visual name="visual"><geometry><box><size>0.4 0.2 0.2</size></box></geometry><material><ambient>0 0 1 1</ambient><diffuse>0 0 1 1</diffuse></material></visual><collision name="col"><geometry><box><size>0.4 0.2 0.2</size></box></geometry></collision></link></model>
+    <model name="block_green"><static>true</static><pose>-7.0200 -11.9200 0.1000 0 0 0</pose><link name="link"><visual name="visual"><geometry><box><size>0.4 0.2 0.2</size></box></geometry><material><ambient>0 1 0 1</ambient><diffuse>0 1 0 1</diffuse></material></visual><collision name="col"><geometry><box><size>0.4 0.2 0.2</size></box></geometry></collision></link></model>
+
+    <!-- 10 pasang bola (merah di dalam loop, hijau di luar) -->
+    <model name="ball_red_1"><static>true</static><pose>9.4790 -5.8540 0.15 0 0 0</pose><link name="l"><visual name="v"><geometry><sphere><radius>0.15</radius></sphere></geometry><material><diffuse>1 0 0 1</diffuse></material></visual><collision name="c"><geometry><sphere><radius>0.15</radius></sphere></geometry></collision></link></model>
+    <model name="ball_green_1"><static>true</static><pose>11.2610 -4.9460 0.15 0 0 0</pose><link name="l"><visual name="v"><geometry><sphere><radius>0.15</radius></sphere></geometry><material><diffuse>0 1 0 1</diffuse></material></visual><collision name="c"><geometry><sphere><radius>0.15</radius></sphere></geometry></collision></link></model>
+    <model name="ball_red_2"><static>true</static><pose>8.4045 -1.7744 0.15 0 0 0</pose><link name="l"><visual name="v"><geometry><sphere><radius>0.15</radius></sphere></geometry><material><diffuse>1 0 0 1</diffuse></material></visual><collision name="c"><geometry><sphere><radius>0.15</radius></sphere></geometry></collision></link></model>
+    <model name="ball_green_2"><static>true</static><pose>10.2955 -2.4256 0.15 0 0 0</pose><link name="l"><visual name="v"><geometry><sphere><radius>0.15</radius></sphere></geometry><material><diffuse>0 1 0 1</diffuse></material></visual><collision name="c"><geometry><sphere><radius>0.15</radius></sphere></geometry></collision></link></model>
+    <model name="ball_red_3"><static>true</static><pose>9.6797 1.0419 0.15 0 0 0</pose><link name="l"><visual name="v"><geometry><sphere><radius>0.15</radius></sphere></geometry><material><diffuse>1 0 0 1</diffuse></material></visual><collision name="c"><geometry><sphere><radius>0.15</radius></sphere></geometry></collision></link></model>
+    <model name="ball_green_3"><static>true</static><pose>11.6203 0.5581 0.15 0 0 0</pose><link name="l"><visual name="v"><geometry><sphere><radius>0.15</radius></sphere></geometry><material><diffuse>0 1 0 1</diffuse></material></visual><collision name="c"><geometry><sphere><radius>0.15</radius></sphere></geometry></collision></link></model>
+    <model name="ball_red_4"><static>true</static><pose>3.2000 6.9600 0.15 0 0 0</pose><link name="l"><visual name="v"><geometry><sphere><radius>0.15</radius></sphere></geometry><material><diffuse>1 0 0 1</diffuse></material></visual><collision name="c"><geometry><sphere><radius>0.15</radius></sphere></geometry></collision></link></model>
+    <model name="ball_green_4"><static>true</static><pose>3.2000 8.9600 0.15 0 0 0</pose><link name="l"><visual name="v"><geometry><sphere><radius>0.15</radius></sphere></geometry><material><diffuse>0 1 0 1</diffuse></material></visual><collision name="c"><geometry><sphere><radius>0.15</radius></sphere></geometry></collision></link></model>
+    <model name="ball_red_5"><static>true</static><pose>1.4000 6.9600 0.15 0 0 0</pose><link name="l"><visual name="v"><geometry><sphere><radius>0.15</radius></sphere></geometry><material><diffuse>1 0 0 1</diffuse></material></visual><collision name="c"><geometry><sphere><radius>0.15</radius></sphere></geometry></collision></link></model>
+    <model name="ball_green_5"><static>true</static><pose>1.4000 8.9600 0.15 0 0 0</pose><link name="l"><visual name="v"><geometry><sphere><radius>0.15</radius></sphere></geometry><material><diffuse>0 1 0 1</diffuse></material></visual><collision name="c"><geometry><sphere><radius>0.15</radius></sphere></geometry></collision></link></model>
+    <model name="ball_red_6"><static>true</static><pose>-0.5000 6.9600 0.15 0 0 0</pose><link name="l"><visual name="v"><geometry><sphere><radius>0.15</radius></sphere></geometry><material><diffuse>1 0 0 1</diffuse></material></visual><collision name="c"><geometry><sphere><radius>0.15</radius></sphere></geometry></collision></link></model>
+    <model name="ball_green_6"><static>true</static><pose>-0.5000 8.9600 0.15 0 0 0</pose><link name="l"><visual name="v"><geometry><sphere><radius>0.15</radius></sphere></geometry><material><diffuse>0 1 0 1</diffuse></material></visual><collision name="c"><geometry><sphere><radius>0.15</radius></sphere></geometry></collision></link></model>
+    <model name="ball_red_7"><static>true</static><pose>-2.3000 6.9600 0.15 0 0 0</pose><link name="l"><visual name="v"><geometry><sphere><radius>0.15</radius></sphere></geometry><material><diffuse>1 0 0 1</diffuse></material></visual><collision name="c"><geometry><sphere><radius>0.15</radius></sphere></geometry></collision></link></model>
+    <model name="ball_green_7"><static>true</static><pose>-2.3000 8.9600 0.15 0 0 0</pose><link name="l"><visual name="v"><geometry><sphere><radius>0.15</radius></sphere></geometry><material><diffuse>0 1 0 1</diffuse></material></visual><collision name="c"><geometry><sphere><radius>0.15</radius></sphere></geometry></collision></link></model>
+    <model name="ball_red_8"><static>true</static><pose>-9.5213 2.6154 0.15 0 0 0</pose><link name="l"><visual name="v"><geometry><sphere><radius>0.15</radius></sphere></geometry><material><diffuse>1 0 0 1</diffuse></material></visual><collision name="c"><geometry><sphere><radius>0.15</radius></sphere></geometry></collision></link></model>
+    <model name="ball_green_8"><static>true</static><pose>-11.1987 3.7046 0.15 0 0 0</pose><link name="l"><visual name="v"><geometry><sphere><radius>0.15</radius></sphere></geometry><material><diffuse>0 1 0 1</diffuse></material></visual><collision name="c"><geometry><sphere><radius>0.15</radius></sphere></geometry></collision></link></model>
+    <model name="ball_red_9"><static>true</static><pose>-10.8355 -0.2045 0.15 0 0 0</pose><link name="l"><visual name="v"><geometry><sphere><radius>0.15</radius></sphere></geometry><material><diffuse>1 0 0 1</diffuse></material></visual><collision name="c"><geometry><sphere><radius>0.15</radius></sphere></geometry></collision></link></model>
+    <model name="ball_green_9"><static>true</static><pose>-12.8245 0.0045 0.15 0 0 0</pose><link name="l"><visual name="v"><geometry><sphere><radius>0.15</radius></sphere></geometry><material><diffuse>0 1 0 1</diffuse></material></visual><collision name="c"><geometry><sphere><radius>0.15</radius></sphere></geometry></collision></link></model>
+    <model name="ball_red_10"><static>true</static><pose>-11.0000 -3.0800 0.15 0 0 0</pose><link name="l"><visual name="v"><geometry><sphere><radius>0.15</radius></sphere></geometry><material><diffuse>1 0 0 1</diffuse></material></visual><collision name="c"><geometry><sphere><radius>0.15</radius></sphere></geometry></collision></link></model>
+    <model name="ball_green_10"><static>true</static><pose>-13.0000 -3.0800 0.15 0 0 0</pose><link name="l"><visual name="v"><geometry><sphere><radius>0.15</radius></sphere></geometry><material><diffuse>0 1 0 1</diffuse></material></visual><collision name="c"><geometry><sphere><radius>0.15</radius></sphere></geometry></collision></link></model>
+
+  </world>
+</sdf>
