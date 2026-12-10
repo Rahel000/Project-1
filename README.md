@@ -1,4 +1,4 @@
-# SImulasi Robot Project1 – Simulasi Navigasi Otonom (ROS 2 + Gazebo)
+# Simulasi Robot Project1 – Simulasi Navigasi Otonom (ROS 2 + Gazebo)
 
 Simulasi robot beroda (differential drive) yang berjalan otomatis melewati lintasan berisi gerbang bola merah-hijau, berhenti untuk memotret balok biru dan balok hijau menggunakan kamera, lalu menuju garis finish di samping kotak start. Dibuat dengan **ROS 2 Jazzy** dan **Gazebo Harmony**, dengan visualisasi di **RViz**.
 
